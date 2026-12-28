@@ -36,3 +36,17 @@ Music Remote — это быстрое и безопасное приложен�
 4. Готово! Телефон запомнит ключ и при следующих запусках будет подключаться автоматически.
 
 🇬🇧 English Overview
+
+Music Remote is a lightweight, zero-cloud remote controller for Windows PCs built with Rust (tokio, axum, egui, Windows SMTC & Core Audio APIs) and native Android (Kotlin, Jetpack Compose, OkHttp, CameraX).
+
+Features
+
+• Universal Media Control: Play/Pause, Next/Prev, interactive seek slider, and real-time album art & track metadata via Windows SMTC.
+• Per-App Volume Mixer: Control volume and mute individual apps (Chrome, Discord, Games, Spotify) independently.
+• Touchpad & Keyboard: Smooth 60 FPS cursor movement, two-finger scrolling, LMB/RMB clicks, and Unicode keyboard input.
+• System Controls: Toggle PC webcam & microphone, capture on-demand screen previews, sync clipboard, and manage power states (Lock, Sleep, Restart, Shutdown).
+• QR-Code Token Security: Strict local Wi-Fi pairing via a 16-character secret token (403 Forbidden for unauthorized devices).
+
+Download
+
+Grab the ready-to-use MusicRemoteServer.exe and MusicRemoteClient.apk from the Releases page.
